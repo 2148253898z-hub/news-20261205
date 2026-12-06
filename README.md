@@ -1,5 +1,9 @@
 # Sum up 5 December 2026's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![make.fun rank](https://make.fun/badge/news-image-20261205/2148253898z-hub/news-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![make.fun reward](https://make.fun/badge/news-image-20261205/2148253898z-hub/news-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
 Entry for the make.fun bounty
 [Sum up 5 December's world news in one image](https://make.fun/bounty/news-image-20261205)
 ($100, ends 2026-12-07 08:00 CST / 2026-12-07 00:00 UTC).
