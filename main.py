@@ -15,6 +15,8 @@ DST = "/output/entry.png"
 
 
 def main() -> int:
+    # Copy, don't re-render: the image is fixed, so both runs write
+    # byte-identical output with no network and no randomness.
     os.makedirs(os.path.dirname(DST), exist_ok=True)
     shutil.copyfile(SRC, DST)
     return 0
